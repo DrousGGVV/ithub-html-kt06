@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Студия «Контур» | Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="brand" href="#works">Студия «Контур»</a>
+      <nav aria-label="Главное меню">
+        <a href="#works">Работы</a>
+        <a href="#about">О студии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <main class="main" id="works">
+      <p class="eyebrow">Портфолио / 01–06</p>
+      <h1>Избранные работы</h1>
+      <p class="intro">Здесь шесть учебных проектов.</p>
+      <div class="catalog">
+        <article class="card card-featured">
+          <div class="card-cover cover-featured">
+            <img src="sever.svg" width="600" height="240" alt="Знак фестиваля: белые линии, похожие на горные вершины">
+            <span class="cover-label">01 / Главный кейс</span>
+          </div>
+          <div class="card-info">
+            <h2>Северный ветер</h2>
+            <p>Плакаты и программа фестиваля документального кино о Севере.</p>
+            <a class="card-link" href="#case-sever">Подробнее <span class="sr-only">о фестивале «Северный ветер»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover cover-tide">02 / Прилив</div>
+          <div class="card-info">
+            <h2>Прилив</h2>
+            <p>Знак, стаканы и меню для небольшой кофейни у набережной.</p>
+            <a class="card-link" href="#case-tide">Подробнее <span class="sr-only">о кофейне «Прилив»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover cover-signal">03 / Сигнал</div>
+          <div class="card-info">
+            <h2>Сигнал</h2>
+            <p>Афиша и билеты для серии концертов электронной музыки.</p>
+            <a class="card-link" href="#case-signal">Подробнее <span class="sr-only">о концертах «Сигнал»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover cover-sketch">04 / Черновик</div>
+          <div class="card-info">
+            <h2>Черновик</h2>
+            <p>Серия обложек для записных книжек и альбомов для эскизов.</p>
+            <a class="card-link" href="#case-sketch">Подробнее <span class="sr-only">о серии «Черновик»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover cover-route">05 / Линия 12</div>
+          <div class="card-info">
+            <h2>Линия 12</h2>
+            <p>Схема пешеходных маршрутов по бывшему заводскому кварталу.</p>
+            <a class="card-link" href="#case-route">Подробнее <span class="sr-only">о маршрутах «Линия 12»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-cover cover-radio">06 / Радио Двор</div>
+          <div class="card-info">
+            <h2>Радио Двор</h2>
+            <p>Знак и шаблоны обложек для подкаста о городских соседях.</p>
+            <a class="card-link" href="#case-radio">Подробнее <span class="sr-only">о подкасте «Радио Двор»</span><span aria-hidden="true"> ↗</span></a>
+          </div>
+        </article>
+      </div>
+      <section class="cases" aria-labelledby="cases-heading">
+        <h2 id="cases-heading">О проектах</h2>
+        <div class="case" id="case-sever"><h3>Северный ветер</h3><p>Горный контур стал общей графикой фестиваля: он связывает плакаты с расписанием показов.</p></div>
+        <div class="case" id="case-tide"><h3>Прилив</h3><p>Волна со знака повторяется на стакане, а одностраничное меню удобно читать прямо у стойки.</p></div>
+        <div class="case" id="case-signal"><h3>Сигнал</h3><p>Для разных концертов линии на афише складываются в разные узоры, а дата и место всегда стоят на одном месте.</p></div>
+        <div class="case" id="case-sketch"><h3>Черновик</h3><p>На каждой обложке оставлено поле для имени владельца и названия проекта.</p></div>
+        <div class="case" id="case-route"><h3>Линия 12</h3><p>На карте отмечены бывшие цеха, проходные дворы и ближайшие остановки.</p></div>
+        <div class="case" id="case-radio"><h3>Радио Двор</h3><p>Номер выпуска и портрет гостя меняются, а рамка в форме двора остаётся общей для всей серии.</p></div>
+      </section>
+    </main>
+
+    <aside class="sidebar" id="about">
+      <h2>О студии</h2>
+      <p>Учебное портфолио вымышленной дизайн-студии. Здесь собраны примеры айдентики, афиш и навигации.</p>
+      <nav aria-label="Разделы портфолио">
+        <a href="#works">Работы</a>
+        <a href="#cases-heading">О проектах</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </aside>
+
+    <footer class="footer" id="contacts">
+      <p>Студия «Контур» · <a href="mailto:studio@example.com">studio@example.com</a> <span>(пример адреса)</span></p>
+    </footer>
+  </div>
+</body>
+</html>
